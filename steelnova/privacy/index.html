@@ -90,7 +90,7 @@
 <!-- ============================ 한국어 ============================ -->
 <section id="ko" lang="ko">
   <h1>STEELNOVA 개인정보 처리방침</h1>
-  <p class="meta">시행일: 2026-12-02</p>
+  <p class="meta">시행일: 2026-12-03</p>
 
   <p>주식회사 아이뉴(INEW CO.,LTD., 브랜드 iNEW Games, 이하 “회사”)는 PC 게임 「STEELNOVA」(Steam판·STOVE판과 추가 콘텐츠 팩, 이하 “게임”)와 관련해 이용자의 정보를 어떻게 처리하는지 「개인정보 보호법」 제30조에 따라 알려 드립니다.</p>
 
@@ -98,6 +98,7 @@
     <p>요약</p>
     <ul>
       <li>게임은 게임을 고치는 데 쓰는 <strong>익명 플레이 통계</strong>만 회사 서버로 보냅니다(처음엔 켜져 있고, 설정에서 언제든 끌 수 있습니다). 이름·계정·IP 주소처럼 사람을 알아볼 수 있는 정보는 보내지도, 저장하지도 않습니다.</li>
+      <li>끝낸 판의 기록은 누구나 보는 <strong>온라인 순위표</strong>에 익명 콜사인(PILOT-XXXX)으로 올라갑니다. 설정에서 켠 경우에만 직접 입력한 파일럿 이름이 보입니다.</li>
       <li>광고, 광고 식별자, 쿠키, 다른 회사의 분석·추적 도구는 없습니다.</li>
       <li>게임 진행 기록은 <strong>이용자 PC 에만</strong> 저장됩니다.</li>
       <li>계정·구매·결제·업적·클라우드 저장은 <strong>Steam(Valve)·STOVE(스마일게이트스토브)</strong>가 처리합니다.</li>
@@ -126,9 +127,26 @@
     <li><strong>인터넷이 없을 때</strong>: 보낼 기록은 PC 에 잠시(최대 14일, 600건) 모아 두었다가 다음에 보냅니다. 통계를 보내지 못해도 게임에는 영향이 없습니다.</li>
   </ul>
 
+  <h2>1-2. 공개 온라인 순위표</h2>
+  <p>익명 플레이 통계를 켜 두면, 혼자 끝낸 판(웨이브 서바이벌·오늘의 작전·보스 러시·기함 호송·소티)의 기록이 <strong>누구나 볼 수 있는 웹 순위표</strong>에 올라갑니다.</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th scope="row">올라가는 기록</th><td>모드, 기체, 위협 단계(난이도), 도달한 웨이브·구간, 점수, 걸린 시간, 격파 수, 이어하기 횟수, 게임 버전, 판(Steam·STOVE), 날짜</td></tr>
+    <tr><th scope="row">순위표에 보이는 이름</th><td>기본은 설치 번호로 만든 <strong>익명 콜사인</strong>(예: PILOT-7F3A). 콜사인으로 설치 번호를 알아낼 수는 없습니다.</td></tr>
+    <tr><th scope="row">파일럿 이름 공개(선택, 기본 꺼짐)</th><td>설정 → 게임플레이 → <strong>‘순위표에 내 파일럿 이름 공개’</strong> 를 켠 경우에만, 직접 입력한 파일럿 이름(2~12자)을 회사 서버로 보내 순위표에 보여 줍니다. 켜는 것이 공개에 동의하는 것이며, 끄면 바로 모든 기록이 콜사인으로 바뀌고 서버에 저장된 이름도 지웁니다.</td></tr>
+  </table>
+  </div>
+  <ul>
+    <li>실명·연락처 등 개인을 알아볼 수 있는 이름은 쓰지 마세요. 욕설·광고·사칭으로 보이는 이름은 자동으로 거르고, 회사가 이름을 가리거나 기록을 순위표에서 내릴 수 있습니다.</li>
+    <li><strong>만 14세 미만 아동은 파일럿 이름 공개를 켜지 마세요.</strong> 알게 되면 이름을 가립니다.</li>
+    <li>공정한 순위를 위해 기록 값이 게임 규칙에 맞는지 서버가 자동으로 검사하며, 비정상으로 보이는 기록은 순위에서만 빠집니다.</li>
+    <li><strong>보관 기간</strong>: 판 원기록은 받은 날부터 60일, 각 순위표에 남는 최고 기록과 콜사인·공개 이름은 순위표를 운영하는 동안 보관합니다(서비스를 끝내면 지웁니다). 기록 삭제는 1항의 설치 번호로 요청하실 수 있습니다.</li>
+    <li>익명 플레이 통계를 끄면 순위표에도 기록이 올라가지 않습니다.</li>
+  </ul>
+
   <h2>2. 이용자 PC 에 저장되는 정보</h2>
   <ul>
-    <li><strong>저장하는 것</strong>: 게임 진행도, 설정, 업적 진행, 기록, 이용자가 직접 입력한 파일럿 이름, 그리고 1항의 보낼 대기 기록과 설치 번호(<code>telemetry.json</code>, 통계를 끄면 지워짐). Steam판에서 파일럿 이름을 입력하지 않으면 Steam 프로필 이름의 앞 12자를 파일럿 이름으로 보여 주고, 계급 기록에 그 이름을 함께 저장합니다. 파일럿 이름은 회사로 보내지 않습니다.</li>
+    <li><strong>저장하는 것</strong>: 게임 진행도, 설정, 업적 진행, 기록, 이용자가 직접 입력한 파일럿 이름, 그리고 1항의 보낼 대기 기록·설치 번호와 1-2항의 아직 못 보낸 순위표 기록(<code>telemetry.json</code>, 통계를 끄면 지워짐). Steam판에서 파일럿 이름을 입력하지 않으면 Steam 프로필 이름의 앞 12자를 파일럿 이름으로 보여 주고, 계급 기록에 그 이름을 함께 저장합니다. 파일럿 이름은 회사로 보내지 않습니다.</li>
     <li><strong>저장 위치</strong>: Steam판 <code>%APPDATA%\STEELNOVA</code>, STOVE판 <code>%APPDATA%\STEELNOVA STOVE</code> 폴더(세이브 파일 <code>profile.json</code>, <code>telemetry.json</code> 과 게임 실행에 쓰이는 임시 파일).</li>
     <li>회사는 이 폴더를 볼 수 없습니다.</li>
     <li><strong>지우는 방법</strong>: 게임 설정의 ‘저장 데이터 삭제’ 또는 위 폴더 삭제. Steam판에서 Steam 클라우드를 켜 두었다면 클라우드 사본은 Valve 가 관리하며 Steam 의 클라우드 설정에서 관리할 수 있습니다.</li>
@@ -162,11 +180,11 @@
   <table>
     <tr><th>수탁자</th><th>위탁 업무</th></tr>
     <tr><td>네이버클라우드 주식회사 (NAVER WORKS)</td><td>회사 이메일(cs@inew.kr) 시스템 운영과 메일 보관</td></tr>
-    <tr><td>Cloudflare, Inc. (미국)</td><td>1항 익명 플레이 통계를 받는 서버와 저장소 운영 (Cloudflare Workers·D1)</td></tr>
+    <tr><td>Cloudflare, Inc. (미국)</td><td>1항 익명 플레이 통계와 1-2항 공개 순위표의 서버·저장소·웹페이지 운영 (Cloudflare Workers·D1)</td></tr>
   </table>
   </div>
   <ul>
-    <li>개인정보의 국외 이전: 없습니다. 문의 메일은 국내에 보관됩니다.</li>
+    <li>개인정보의 국외 이전: 문의 메일은 국내에 보관됩니다. 1-2항에서 이용자가 공개를 켠 파일럿 이름은 Cloudflare, Inc.(미국)의 클라우드(저장소 지역: 아시아·태평양)에 저장되며, 게임이 순위표 기록을 보낼 때 네트워크로 전송됩니다(보관: 공개를 끌 때까지).</li>
     <li>참고로, 1항의 익명 통계(개인을 알아볼 수 있는 정보 없음)는 미국 회사 Cloudflare, Inc. 의 클라우드에 저장됩니다(저장소 지역: 아시아·태평양). 게임이 통계를 보낼 때 이용자의 IP 주소가 Cloudflare 네트워크를 거치지만 회사 서버는 이를 저장하지 않으며, 서버의 접속 기록(로그) 기능도 꺼 두었습니다. Cloudflare 는 자신의 개인정보 처리방침에 따라 네트워크 보안·운영을 위해 접속 정보를 처리할 수 있습니다.</li>
   </ul>
 
@@ -174,10 +192,10 @@
   <p>보유 기간이 끝나거나 처리 목적을 이룬 정보는 지체 없이 파기합니다. 전자 파일(메일·첨부 자료)은 복구할 수 없는 방법으로 삭제하고(휴지통 비우기 포함), 종이 출력물은 분쇄합니다. 익명 통계의 원자료는 받은 날부터 60일이 지나면 서버에서 지웁니다.</p>
 
   <h2>8. 이용자와 법정대리인의 권리와 행사 방법</h2>
-  <p>이용자(만 14세 미만 아동은 법정대리인)는 회사가 문의 처리로 보관한 자신의 개인정보에 대해 언제든지 열람·정정·삭제·처리정지를 요구할 수 있습니다. <a href="mailto:cs@inew.kr">cs@inew.kr</a>로 요청하시면 본인 확인 후 지체 없이 조치하며, 열람 요구는 10일 이내에 처리합니다. 대리인을 통해 요구하실 때는 위임장을 함께 보내 주세요. 익명 플레이 통계는 게임 설정에서 직접 끌 수 있고, 이미 보낸 기록의 삭제는 1항의 방법으로 요청하실 수 있습니다.</p>
+  <p>이용자(만 14세 미만 아동은 법정대리인)는 회사가 문의 처리로 보관한 자신의 개인정보에 대해 언제든지 열람·정정·삭제·처리정지를 요구할 수 있습니다. <a href="mailto:cs@inew.kr">cs@inew.kr</a>로 요청하시면 본인 확인 후 지체 없이 조치하며, 열람 요구는 10일 이내에 처리합니다. 대리인을 통해 요구하실 때는 위임장을 함께 보내 주세요. 익명 플레이 통계와 순위표 이름 공개는 게임 설정에서 직접 끌 수 있고, 이미 보낸 기록의 삭제는 1항의 방법으로 요청하실 수 있습니다.</p>
 
   <h2>9. 아동의 개인정보</h2>
-  <p>게임은 아동을 포함한 누구의 개인정보도 수집하지 않습니다(1항의 익명 통계에는 개인을 알아볼 수 있는 정보가 없습니다). 만 14세 미만 아동이 문의하실 때는 법정대리인(부모님 등)이 대신 보내 주시기 바랍니다.</p>
+  <p>게임은 아동을 포함한 누구의 개인정보도 수집하지 않습니다(1항의 익명 통계에는 개인을 알아볼 수 있는 정보가 없습니다). 만 14세 미만 아동은 순위표 이름 공개(1-2항)를 켜지 말고, 문의하실 때는 법정대리인(부모님 등)이 대신 보내 주시기 바랍니다.</p>
 
   <h2>10. 안전성 확보 조치</h2>
   <ul>
@@ -206,10 +224,11 @@
   </ul>
 
   <h2>14. 게임의 외부 통신과 방침의 변경</h2>
-  <p>이 게임이 회사 쪽으로 하는 통신은 1항의 익명 플레이 통계 하나뿐입니다. 그 밖의 통신은 Steam·STOVE 플랫폼 기능(3항)과 이용자가 누른 링크로 여는 웹페이지입니다. 온라인 협동은 꺼져 있으며 이용자가 켤 수 없습니다. 앞으로 온라인 협동처럼 정보를 주고받는 기능을 더하거나 통계 항목을 바꾸면 그 버전을 내기 <strong>전에</strong> 이 방침을 고쳐 이 페이지에 알리고 시행일을 바꿉니다.</p>
+  <p>이 게임이 회사 쪽으로 하는 통신은 1항의 익명 플레이 통계와 1-2항의 순위표 기록뿐입니다(같은 설정으로 켜고 끕니다). 메인 메뉴의 ‘온라인 순위표’ 버튼은 순위표 웹페이지를 기본 웹 브라우저로 엽니다. 그 밖의 통신은 Steam·STOVE 플랫폼 기능(3항)과 이용자가 누른 링크로 여는 웹페이지입니다. 온라인 협동은 꺼져 있으며 이용자가 켤 수 없습니다. 앞으로 온라인 협동처럼 정보를 주고받는 기능을 더하거나 통계 항목을 바꾸면 그 버전을 내기 <strong>전에</strong> 이 방침을 고쳐 이 페이지에 알리고 시행일을 바꿉니다.</p>
 
   <h2>15. 변경 이력</h2>
   <ul>
+    <li>2026-12-03 (3판): 공개 온라인 순위표(1-2항)와 파일럿 이름 공개(선택)를 더하고 위탁·국외 이전·권리·아동·외부 통신 항목을 고쳤습니다.</li>
     <li>2026-12-02 (2판): 익명 플레이 통계(1항)를 더하고 위탁(Cloudflare), 보관 기간, 끄는 방법, 자동 수집 장치 항목을 고쳤습니다.</li>
     <li>2026-12-02 (1판): 처음 게시(게임은 회사로 어떤 정보도 보내지 않음). 이 판으로 출시된 게임은 없습니다.</li>
   </ul>
@@ -222,7 +241,7 @@
 <!-- ============================ English ============================ -->
 <section id="en" lang="en">
   <h1>STEELNOVA Privacy Policy</h1>
-  <p class="meta">Effective date: 2026-12-02</p>
+  <p class="meta">Effective date: 2026-12-03</p>
 
   <p>INEW CO.,LTD. (brand: iNEW Games; “we”) explains how information is handled in connection with the PC game STEELNOVA (the Steam and STOVE versions and their content packs; “the game”).</p>
 
@@ -230,6 +249,7 @@
     <p>In short</p>
     <ul>
       <li>The game sends us <strong>anonymous play statistics</strong> only, to help us improve it (on by default; you can turn it off in Settings at any time). Nothing that identifies you — no name, account or IP address — is sent or stored.</li>
+      <li>Runs you finish are posted to a public <strong>online leaderboard</strong> under an anonymous call sign (PILOT-XXXX); your typed pilot name is shown only if you turn that on in Settings.</li>
       <li>There is no advertising, no advertising identifier, no cookies and no third-party analytics or tracking tools.</li>
       <li>Your progress is saved <strong>only on your PC</strong>.</li>
       <li>Accounts, purchases, payments, achievements and cloud saves are handled by <strong>Steam (Valve) and STOVE (Smilegate Stove)</strong>.</li>
@@ -259,9 +279,26 @@
     <li>Where data protection laws such as the EU/UK GDPR apply, we process these statistics in our legitimate interest in improving the game; you can object at any time by turning them off in Settings.</li>
   </ul>
 
+  <h2>1-2. Public online leaderboard</h2>
+  <p>While the anonymous play statistics are on, runs you finish alone (Wave Survival, Daily Operation, Boss Rush, Flagship Convoy, Sortie) are posted to a <strong>public web leaderboard</strong> anyone can view.</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th scope="row">What is posted</th><td>mode, mech, threat level (difficulty), wave / leg reached, score, time taken, kills, number of resumes, game version, edition (Steam / STOVE), date</td></tr>
+    <tr><th scope="row">The name on the board</th><td>by default an <strong>anonymous call sign</strong> made from your install number (e.g. PILOT-7F3A). The install number cannot be worked out from it.</td></tr>
+    <tr><th scope="row">Showing your pilot name (optional, off by default)</th><td>only if you turn on Settings → Gameplay → <strong>“Show my pilot name on the leaderboard”</strong>, the pilot name you typed (2–12 characters) is sent to our server and shown on the board. Turning it on is your consent to show it; turning it off switches all your records back to the call sign at once and deletes the stored name.</td></tr>
+  </table>
+  </div>
+  <ul>
+    <li>Do not use your real name, contact details or anything else that identifies you. Names that look abusive, like advertising or like impersonation are filtered automatically, and we may hide a name or remove a record from the board.</li>
+    <li><strong>Children under 14 should not turn on the pilot-name option.</strong> If we learn of it, we hide the name.</li>
+    <li>To keep the board fair, the server automatically checks that the values fit the game's rules; records that look abnormal are only left out of the rankings.</li>
+    <li><strong>Retention</strong>: raw run records are kept for 60 days; the best record left on each board, the call sign and an opted-in name are kept while the leaderboard is operated (deleted when the service ends). You can ask for deletion using your install number as described in section 1.</li>
+    <li>If you turn the anonymous statistics off, nothing is posted to the leaderboard either.</li>
+  </ul>
+
   <h2>2. Information stored on your PC</h2>
   <ul>
-    <li><strong>What</strong>: your progress, settings, achievement progress, records, any pilot name you type, and the statistics waiting to be sent plus the install number from section 1 (<code>telemetry.json</code>, deleted when statistics are turned off). On Steam, if you do not type a pilot name, the first 12 characters of your Steam profile name are shown as your pilot name and stored with your rank record. Pilot names are never sent to us.</li>
+    <li><strong>What</strong>: your progress, settings, achievement progress, records, any pilot name you type, and the statistics waiting to be sent plus the install number from section 1 and leaderboard records not yet sent from section 1-2 (<code>telemetry.json</code>, deleted when statistics are turned off). On Steam, if you do not type a pilot name, the first 12 characters of your Steam profile name are shown as your pilot name and stored with your rank record. Pilot names are never sent to us.</li>
     <li><strong>Where</strong>: Steam version <code>%APPDATA%\STEELNOVA</code>, STOVE version <code>%APPDATA%\STEELNOVA STOVE</code> (the save file <code>profile.json</code>, <code>telemetry.json</code> and temporary files the game needs to run).</li>
     <li>We cannot see this folder.</li>
     <li><strong>How to delete</strong>: use “Delete save data” in the game settings, or delete the folder. If you turned on Steam Cloud, the cloud copy is held by Valve and can be managed in Steam’s cloud settings.</li>
@@ -296,11 +333,11 @@
   <table>
     <tr><th>Provider</th><th>Service</th></tr>
     <tr><td>NAVER Cloud Corp. (NAVER WORKS)</td><td>operates and stores our email (cs@inew.kr)</td></tr>
-    <tr><td>Cloudflare, Inc. (USA)</td><td>runs the server and database that receive the anonymous play statistics of section 1 (Cloudflare Workers and D1)</td></tr>
+    <tr><td>Cloudflare, Inc. (USA)</td><td>runs the server, database and web page for the anonymous play statistics of section 1 and the public leaderboard of section 1-2 (Cloudflare Workers and D1)</td></tr>
   </table>
   </div>
   <ul>
-    <li>Personal information is not transferred abroad. Our email is stored in the Republic of Korea.</li>
+    <li>Our email is stored in the Republic of Korea. A pilot name you choose to make public (section 1-2) is stored in the cloud of Cloudflare, Inc. (USA; database region: Asia-Pacific) and sent over the network when the game posts a leaderboard record (kept until you turn the option off).</li>
     <li>For transparency: the anonymous statistics of section 1 (nothing that identifies you) are stored in the cloud of Cloudflare, Inc., a US company (database region: Asia-Pacific). When the game sends them, your IP address passes through Cloudflare’s network, but our server does not store it and its access logging is switched off. Cloudflare may process connection data for network security and operation under its own privacy policy.</li>
   </ul>
 
@@ -308,10 +345,10 @@
   <p>When the retention period ends or the purpose is fulfilled, we delete the information without delay. Electronic files (emails and attachments) are deleted so they cannot be recovered (including emptying the trash), and any printouts are shredded. Raw statistics records are deleted from the server 60 days after we receive them.</p>
 
   <h2>8. Your rights</h2>
-  <p>You (or your legal guardian if you are under 14) may at any time ask us to access, correct, delete or stop processing the personal information we hold from your inquiry. Email <a href="mailto:cs@inew.kr">cs@inew.kr</a>; we will act without delay after confirming it is you, and answer access requests within 10 days. If someone asks on your behalf, please include a letter of authorisation. You can turn the anonymous statistics off yourself in the game settings, and ask for already-sent records to be deleted as described in section 1.</p>
+  <p>You (or your legal guardian if you are under 14) may at any time ask us to access, correct, delete or stop processing the personal information we hold from your inquiry. Email <a href="mailto:cs@inew.kr">cs@inew.kr</a>; we will act without delay after confirming it is you, and answer access requests within 10 days. If someone asks on your behalf, please include a letter of authorisation. You can turn the anonymous statistics and the leaderboard name off yourself in the game settings, and ask for already-sent records to be deleted as described in section 1.</p>
 
   <h2>9. Children</h2>
-  <p>The game collects no personal information from anyone, including children (the anonymous statistics of section 1 contain nothing that identifies a person). If a child under 14 wants to contact us, please ask a parent or legal guardian to write to us instead.</p>
+  <p>The game collects no personal information from anyone, including children (the anonymous statistics of section 1 contain nothing that identifies a person). Children under 14 should not turn on the leaderboard name option (section 1-2), and if a child under 14 wants to contact us, please ask a parent or legal guardian to write to us instead.</p>
 
   <h2>10. Security</h2>
   <ul>
@@ -330,10 +367,11 @@
   </ul>
 
   <h2>13. The game’s network use and changes to this policy</h2>
-  <p>The only connection the game makes to us is the anonymous play statistics of section 1. Other network use is the Steam / STOVE platform features (section 3) and web pages opened from links you click. Online co-op is switched off and cannot be turned on by players. If we add a feature that exchanges information, such as online co-op, or change what the statistics contain, we will update this policy on this page and change the effective date <strong>before</strong> that version is released.</p>
+  <p>The only connections the game makes to us are the anonymous play statistics of section 1 and the leaderboard records of section 1-2 (one switch for both). The “Online leaderboard” button in the main menu opens the leaderboard web page in your default browser. Other network use is the Steam / STOVE platform features (section 3) and web pages opened from links you click. Online co-op is switched off and cannot be turned on by players. If we add a feature that exchanges information, such as online co-op, or change what the statistics contain, we will update this policy on this page and change the effective date <strong>before</strong> that version is released.</p>
 
   <h2>14. Change history</h2>
   <ul>
+    <li>2026-12-03 (version 3): added the public online leaderboard (section 1-2) and the optional public pilot name, and updated service providers, overseas transfer, rights, children and network use.</li>
     <li>2026-12-02 (version 2): added the anonymous play statistics (section 1) and updated the service providers (Cloudflare), retention, how to turn it off, and cookies and similar tools.</li>
     <li>2026-12-02 (version 1): first published (the game sent no information to us). No released version of the game used that version.</li>
   </ul>
